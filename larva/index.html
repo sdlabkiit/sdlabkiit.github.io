@@ -10,46 +10,64 @@
   :root { --navy:#0B2545; --teal:#0F7C8C; --lteal:#E3F2F4; --coral:#D7263D; --gold:#F4A259; --ink:#1F2933; --muted:#52606D; --panel:#F3F6F9; }
   * { box-sizing: border-box; }
   body { margin:0; font-family: Calibri, "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
-  header { background:var(--navy); color:#fff; padding:28px 20px 24px; text-align:center; }
+  header { position:relative; background:var(--navy); color:#fff; padding:28px 20px 24px; text-align:center; }
   header h1 { margin:0 auto 8px; max-width:900px; font-size:clamp(22px,3.6vw,34px); line-height:1.25; }
   header p { margin:4px 0; color:#C9D6E3; font-size:16px; }
   header .tag { display:inline-block; margin-top:10px; background:var(--teal); color:#fff; padding:4px 14px; border-radius:999px; font-weight:600; font-size:14px; }
-  main { max-width:1100px; margin:0 auto; padding:24px 16px 40px; }
+  .labbtn { position:absolute; top:14px; right:16px; color:#fff; border:1.5px solid rgba(255,255,255,.55); border-radius:999px; padding:6px 14px; font-size:14px; font-weight:600; text-decoration:none; background:rgba(255,255,255,.06); }
+  .labbtn:hover { background:#fff; color:var(--navy); }
+  @media (max-width:640px) { .labbtn { position:static; display:inline-block; margin-bottom:12px; } }
+  main { max-width:1180px; margin:0 auto; padding:24px 16px 40px; }
   section { margin-bottom:36px; }
   h2 { background:var(--navy); color:#fff; border-radius:12px; padding:10px 18px; font-size:22px; margin:0 0 16px; }
   .intro { font-size:17px; max-width:900px; }
-  .grid { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:24px; align-items:start; }
-  @media (max-width:820px) { .grid { grid-template-columns:1fr; } }
-  .viewer { position:relative; background:#000; border-radius:12px; overflow:hidden; aspect-ratio:1/1; }
-  .viewer img { width:100%; height:100%; display:block; object-fit:cover; }
-  .badge { position:absolute; left:12px; top:12px; background:rgba(11,37,69,.85); color:#fff; padding:6px 12px; border-radius:8px; font-weight:700; font-size:18px; }
+  .grid { display:grid; grid-template-columns: minmax(0,1.45fr) minmax(0,1fr); gap:24px; align-items:start; }
+  @media (max-width:860px) { .grid { grid-template-columns:1fr; } }
+  .viewer { position:relative; background:#000; border-radius:12px; overflow:hidden; aspect-ratio:6/5; touch-action:none; cursor:grab; user-select:none; }
+  .viewer.drag { cursor:grabbing; }
+  .viewer img { position:absolute; left:0; top:0; width:100%; height:100%; transform-origin:0 0; will-change:transform; -webkit-user-drag:none; }
+  .badge { position:absolute; left:12px; top:12px; background:rgba(11,37,69,.85); color:#fff; padding:6px 12px; border-radius:8px; font-weight:700; font-size:18px; pointer-events:none; }
   .badge.focus { background:rgba(244,162,89,.95); color:var(--navy); }
-  .scalebar { position:absolute; right:16px; bottom:16px; color:#fff; font-weight:700; text-align:center; font-size:14px; }
-  .scalebar div { height:4px; background:#fff; margin-bottom:4px; }
+  .zoombox { position:absolute; right:12px; top:12px; display:flex; flex-direction:column; gap:6px; }
+  .zoombox button { width:38px; height:38px; padding:0; font-size:20px; line-height:38px; background:rgba(11,37,69,.85); }
+  .scalebar { position:absolute; right:16px; bottom:14px; color:#fff; font-weight:700; text-align:center; font-size:14px; pointer-events:none; text-shadow:0 0 4px #000; }
+  .scalebar div { height:4px; background:#fff; margin-bottom:4px; box-shadow:0 0 3px #000; }
   .controls { margin-top:14px; display:flex; gap:12px; align-items:center; }
   input[type=range] { flex:1; accent-color:var(--coral); height:28px; }
   button { background:var(--teal); color:#fff; border:0; border-radius:8px; padding:8px 14px; font-size:15px; font-weight:600; cursor:pointer; }
   button:hover { background:var(--navy); }
-  .ticks { display:flex; justify-content:space-between; color:var(--muted); font-size:13px; margin-top:2px; }
+  .ticks { position:relative; height:20px; color:var(--muted); font-size:13px; margin:2px 0 0 0; }
+  .ticks span { position:absolute; transform:translateX(-50%); white-space:nowrap; }
   .card { background:var(--panel); border-radius:12px; padding:16px 20px; }
   .card h3 { margin:0 0 8px; color:var(--navy); font-size:19px; }
   .card ul { margin:0; padding-left:20px; }
   .card li { margin:4px 0; }
-  #plot3d { width:100%; aspect-ratio:1/1; background:#0d1117; border-radius:12px; }
+  #plot3d { width:100%; aspect-ratio:6/5; background:#0d1117; border-radius:12px; overflow:hidden; }
   .loading { color:#9aa5b1; display:flex; align-items:center; justify-content:center; height:100%; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
   .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
-  @media (max-width:700px) { .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:760px) { .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
   .stat { background:var(--lteal); border-radius:12px; padding:14px; text-align:center; }
-  .stat b { display:block; font-size:26px; color:var(--navy); }
+  .stat b { display:block; font-size:24px; color:var(--navy); }
   .stat span { color:var(--muted); font-size:14px; }
+  .note { color:var(--muted); font-size:14px; margin-top:10px; }
   .legend { display:flex; gap:16px; flex-wrap:wrap; margin-top:10px; font-size:14px; color:var(--muted); }
-  .cbar { height:10px; width:140px; border-radius:4px; display:inline-block; vertical-align:middle; margin:0 6px; }
-  footer { background:var(--panel); padding:20px 16px; text-align:center; color:var(--muted); font-size:14px; }
+  .cbar { height:10px; width:140px; border-radius:4px; display:inline-block; vertical-align:middle; margin:0 6px; background:linear-gradient(90deg,#000004,#56106e,#bb3754,#f98e09,#fcffa4); }
+  .contact { background:var(--lteal); border-radius:12px; padding:18px 20px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between; }
+  .contact p { margin:0; font-size:17px; }
+  .btn { display:inline-block; background:var(--teal); color:#fff; text-decoration:none; border-radius:8px; padding:10px 18px; font-weight:600; font-size:15px; }
+  .btn:hover { background:var(--navy); }
+  .btn.outline { background:transparent; color:var(--teal); border:2px solid var(--teal); }
+  .btn.outline:hover { background:var(--teal); color:#fff; }
+  .small { font-size:13px; color:var(--muted); display:block; margin-top:6px; text-align:right; }
+  .small a { color:var(--teal); }
+  footer { background:var(--panel); padding:18px 16px; text-align:center; color:var(--muted); font-size:14px; }
   footer a { color:var(--teal); font-weight:600; }
 </style>
 </head>
 <body>
 <header>
+  <a class="labbtn" href="https://sdlabkiit.github.io/">← SD Lab website</a>
   <h1>Label-Free Structural and Biological Characterization of Mosquito Larvae via Digital Holography</h1>
   <p>Anushree Dash, Aditya R. Nayak and Sumit Dass</p>
   <p>KIIT Deemed to be University, Bhubaneswar &nbsp;·&nbsp; Harbor Branch Oceanographic Institute, Florida Atlantic University</p>
@@ -58,38 +76,45 @@
 
 <main>
   <section>
-    <p class="intro">One camera frame of a live, free-swimming mosquito larva holds its full 3D information. Below you can refocus that single hologram through the cuvette, then turn the reconstructed larva around in 3D.</p>
+    <p class="intro">One camera frame of a live, free-swimming mosquito larva holds the 3D information of the whole cuvette. Below you can refocus that single hologram from the front wall of the cuvette to the back wall, then turn the reconstructed larva around in 3D.</p>
   </section>
 
   <section>
     <h2>1 · Focus through the cuvette</h2>
     <div class="grid">
       <div>
-        <div class="viewer">
-          <img id="zimg" src="zstack/z61.0.jpg" alt="Reconstructed hologram of the larva at the selected depth">
-          <div id="zbadge" class="badge">z = 61.0 mm</div>
-          <div class="scalebar" style="width:23.4%"><div></div>500 µm</div>
+        <div class="viewer" id="viewer">
+          <img id="zimg" src="zstack/z60.0.webp" alt="Reconstructed hologram at the selected depth" draggable="false">
+          <div id="zbadge" class="badge">z = 60.0 mm ✓ larva in focus</div>
+          <div class="zoombox">
+            <button id="zin" aria-label="Zoom in">+</button>
+            <button id="zout" aria-label="Zoom out">−</button>
+            <button id="zreset" aria-label="Reset zoom" style="font-size:16px">⟲</button>
+          </div>
+          <div class="scalebar"><div id="sbarline"></div><span id="sbartxt">1 mm</span></div>
         </div>
         <div class="controls">
           <button id="play" aria-label="Play or pause the focus sweep">▶ Play</button>
-          <input id="zslider" type="range" min="55" max="65" step="0.2" value="61" aria-label="Reconstruction depth z in mm">
+          <input id="zslider" type="range" min="53.6" max="62.4" step="0.2" value="60" aria-label="Reconstruction depth z in mm">
         </div>
-        <div class="ticks"><span>55 mm</span><span>60 mm</span><span>65 mm</span></div>
+        <div class="ticks" id="ticks"></div>
       </div>
       <div class="card">
         <h3>What you are seeing</h3>
         <ul>
-          <li>Each image is the <b>same recorded hologram</b>, numerically refocused to a different depth z (distance to the camera sensor).</li>
-          <li>The slider covers the scan range 55–65 mm used in our pipeline, in 0.2 mm steps.</li>
-          <li>Far from the larva the image is blurred fringes. Near <b>z ≈ 61 mm</b> the body, hairs and outline become sharp.</li>
-          <li>No lens is moved: the focusing is done entirely in software.</li>
+          <li>Each image is the <b>same recorded hologram</b> (one camera frame), numerically refocused to a different depth z.</li>
+          <li>The slider spans the cuvette, from the front wall (≈ 53.9 mm) to the back wall (≈ 62.0 mm).</li>
+          <li>At <b>z ≈ 60.0 mm</b> the larva is sharp: body segments and fine hairs appear. Other particles come into focus at their own depths.</li>
+          <li><b>Zoom:</b> scroll, pinch or use the + / − buttons; drag to move around.</li>
+          <li><b>▶ Play</b> sweeps through the cuvette and pauses 5 s on the larva's focal plane.</li>
         </ul>
         <h3 style="margin-top:14px">Setup</h3>
         <ul>
           <li>Gabor-style inline digital holography</li>
           <li>650 nm laser diode, collimated beam</li>
           <li>Larva in water, quartz glass cuvette</li>
-          <li>Blackfly S GigE monochrome camera, 5 MP, 18 fps</li>
+          <li>Blackfly S GigE monochrome camera, 5 MP</li>
+          <li>z is the air-equivalent reconstruction distance</li>
         </ul>
       </div>
     </div>
@@ -100,23 +125,27 @@
     <div class="grid">
       <div>
         <div id="plot3d"><div class="loading">Loading 3D view…</div></div>
-        <div class="legend">
-          <span>Body colour: dry-mass density <span class="cbar" style="background:linear-gradient(90deg,#000004,#56106e,#bb3754,#f98e09,#fcffa4)"></span>low → high</span>
-          <span>Dots: centre-line depth z <span class="cbar" style="background:linear-gradient(90deg,#30123b,#4686fb,#1ae4b6,#a2fc3c,#faba39,#e4460a,#7a0403)"></span>58.5 → 62.5 mm</span>
+        <div class="row">
+          <button id="spin">▶ Auto-rotate</button>
+          <button id="top">Camera view</button>
+          <button id="side">Side view</button>
+          <button id="reset">Reset view</button>
         </div>
+        <div class="legend"><span>Body colour: optical path (dry-mass density) <span class="cbar"></span>low → high</span></div>
       </div>
       <div class="card">
         <h3>How to use</h3>
         <ul>
           <li><b>Drag</b> to rotate a full 360°, <b>scroll or pinch</b> to zoom.</li>
-          <li>Hover a point to read its x, y, z.</li>
-          <li><button id="spin" style="margin-top:6px">⟳ Auto-rotate</button> <button id="reset" style="margin-top:6px">Reset view</button></li>
+          <li><b>▶ Auto-rotate</b> spins the larva; click again to stop.</li>
+          <li>Hover the body to read x, y, z.</li>
         </ul>
         <h3 style="margin-top:14px">What is plotted</h3>
         <ul>
-          <li>Body points from the reconstructed larva outline, coloured by the dry-mass density from the phase (optical path difference).</li>
-          <li>10 centre-line points from head (★) to tail (▲), each at its depth from the focus measurement.</li>
-          <li>The body thickness is drawn from the measured width, assuming a round cross-section.</li>
+          <li><b>Body:</b> the larva's measured outline and width along its length, drawn as a round body at its measured depth.</li>
+          <li><b>Colour:</b> optical path difference from the reconstructed phase, which is proportional to dry-mass density.</li>
+          <li><b>White outline:</b> the larva's edge found in the in-focus image.</li>
+          <li><b>Dots:</b> 21 centre-line points from head (◆) to tail (■).</li>
         </ul>
       </div>
     </div>
@@ -125,76 +154,135 @@
   <section>
     <h2>3 · Key results</h2>
     <div class="stats">
-      <div class="stat"><b>(1.47, 3.28, 61.06)</b><span>3D centroid x, y, z (mm)</span></div>
-      <div class="stat"><b>2.35 mm</b><span>body length</span></div>
-      <div class="stat"><b>450.1 ng</b><span>estimated dry mass</span></div>
-      <div class="stat"><b>L3</b><span>probable life stage</span></div>
+      <div class="stat"><b>(1.47, 2.35, 60.02)</b><span>3D centroid x, y, z (mm)</span></div>
+      <div class="stat"><b>2.17 mm</b><span>body length</span></div>
+      <div class="stat"><b>0.47 mm</b><span>maximum body width</span></div>
+      <div class="stat"><b>0.15 µg</b><span>optical dry-mass index (lower bound)</span></div>
+    </div>
+    <p class="note">Values from our updated analysis (Dec 2026). The poster shows the initial analysis of the same larva. Depth z is the air-equivalent distance from the camera sensor.</p>
+  </section>
+
+  <section>
+    <div class="contact">
+      <p>For more details, please contact <b>Dr. Sumit Dass</b>.</p>
+      <div>
+        <span><a class="btn" id="mailbtn" href="#">✉ Email Dr. Sumit Dass</a> <a class="btn outline" href="https://sdlabkiit.github.io/">Visit SD Lab</a></span>
+        <span class="small">No email app? <a id="gmailbtn" href="#" target="_blank" rel="noopener">Write in Gmail</a></span>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
-  Inline digital holography, data recorded at NCBS Bengaluru. Samples courtesy of Dr. Sonia Sen (TIGS).<br>
   <a href="https://sdlabkiit.github.io/">SD Lab, School of Electronics Engineering, KIIT</a>
 </footer>
 
 <script>
 (function () {
-  // ── focus slider ──
+  // ── contact links ──
+  const TO = 'sumit.dassfet' + '@' + 'kiit.ac.in', CC = 'sumitdass87' + '@' + 'gmail.com';
+  const SUBJ = 'Enquiry: holographic imaging of mosquito larvae (Photonics 2026, Poster 422)';
+  const BODY = 'Dear Dr. Dass,\n\nI saw your interactive results on the holographic imaging of mosquito larvae (Photonics 2026, Poster 422) and would like to know more about this work.\n\nMy question / interest:\n\n\nName:\nAffiliation:\n\nThank you.';
+  const E = encodeURIComponent;
+  document.getElementById('mailbtn').href = 'mailto:' + TO + '?cc=' + E(CC) + '&subject=' + E(SUBJ) + '&body=' + E(BODY);
+  document.getElementById('gmailbtn').href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + E(TO) + '&cc=' + E(CC) + '&su=' + E(SUBJ) + '&body=' + E(BODY);
+
+  let sc = 1, tx = 0, ty = 0;
+  // ── focus stack ──
+  const ZMIN = 53.6, ZMAX = 62.4, STEP = 0.2, ZF = 60.0, FIELD_MM = 1800 * 2.74e-3; // image width in mm
   const slider = document.getElementById('zslider'), img = document.getElementById('zimg'),
-        badge = document.getElementById('zbadge'), play = document.getElementById('play');
-  const zs = []; for (let z = 550; z <= 650; z += 2) zs.push((z / 10).toFixed(1));
-  zs.forEach(z => { const im = new Image(); im.src = 'zstack/z' + z + '.jpg'; }); // preload
+        badge = document.getElementById('zbadge'), play = document.getElementById('play'), viewer = document.getElementById('viewer');
+  const zs = []; for (let k = 0; ZMIN + k * STEP <= ZMAX + 1e-9; k++) zs.push((ZMIN + k * STEP).toFixed(1));
+  const src = z => 'zstack/z' + z + '.webp';
+  const hd = z => (sc > 1.4 && +z >= 58.79 && +z <= 61.21) ? 'zstack_hd/z' + z + '.webp' : src(z);
+  const keep = [];
+  zs.slice().sort((a, b) => Math.abs(a - ZF) - Math.abs(b - ZF)).forEach((z, i) => setTimeout(() => { const im = new Image(); im.src = src(z); keep.push(im); }, 40 * i));
+  const ticks = document.getElementById('ticks');
+  [[53.9, 'front wall'], [60.0, 'larva'], [62.0, 'back wall']].forEach(([z, t]) => {
+    const s = document.createElement('span'); s.style.left = ((z - ZMIN) / (ZMAX - ZMIN) * 100) + '%'; s.textContent = '▲ ' + t; ticks.appendChild(s);
+  });
   function show(v) {
-    const z = (+v).toFixed(1);
-    img.src = 'zstack/z' + z + '.jpg';
-    const near = Math.abs(z - 61.0) < 0.3;
-    badge.textContent = 'z = ' + z + ' mm' + (near ? '  ✓ in focus' : '');
+    const z = (+v).toFixed(1); const s2 = hd(z); if (!img.src.endsWith(s2)) img.src = s2;
+    const near = Math.abs(z - ZF) < 0.15;
+    badge.textContent = 'z = ' + z + ' mm' + (near ? '  ✓ larva in focus' : '');
     badge.classList.toggle('focus', near);
   }
-  slider.addEventListener('input', e => show(e.target.value));
-  show(slider.value);
   let timer = null, dir = 1;
-  play.addEventListener('click', () => {
-    if (timer) { clearInterval(timer); timer = null; play.textContent = '▶ Play'; return; }
-    play.textContent = '❚❚ Pause';
-    timer = setInterval(() => {
-      let v = +slider.value + 0.2 * dir;
-      if (v >= 65) { v = 65; dir = -1; } if (v <= 55) { v = 55; dir = 1; }
-      slider.value = v.toFixed(1); show(slider.value);
-    }, 120);
-  });
+  function stopPlay() { if (timer) { clearTimeout(timer); timer = null; play.textContent = '▶ Play'; } }
+  slider.addEventListener('input', e => { stopPlay(); show(e.target.value); });
+  function tick() {
+    let v = Math.round((+slider.value + STEP * dir) * 10) / 10;
+    if (v >= ZMAX) { v = ZMAX; dir = -1; } if (v <= ZMIN) { v = ZMIN; dir = 1; }
+    slider.value = v; show(v);
+    timer = setTimeout(tick, Math.abs(v - ZF) < 0.05 ? 5000 : 160);
+  }
+  play.addEventListener('click', () => { if (timer) { stopPlay(); return; } play.textContent = '❚❚ Pause'; timer = setTimeout(tick, 60); });
 
-  // ── 3D view ──
-  const INFERNO = [[0.0, "#000004"], [0.125, "#210c4a"], [0.25, "#57106e"], [0.375, "#8a226a"], [0.5, "#bc3754"], [0.625, "#e45a31"], [0.75, "#f98e09"], [0.875, "#f9cb35"], [1.0, "#fcffa4"]];
-  const TURBO = [[0.0, "#30123b"], [0.1, "#4559cb"], [0.2, "#3e9bfe"], [0.3, "#19d5cd"], [0.4, "#46f884"], [0.5, "#a4fc3c"], [0.6, "#e1dd37"], [0.7, "#fea431"], [0.8, "#f05b12"], [0.9, "#c32503"], [1.0, "#7a0403"]];
+  // ── zoom & pan ──
+  const sbarLine = document.getElementById('sbarline'), sbarTxt = document.getElementById('sbartxt');
+  function apply() {
+    const W = viewer.clientWidth, H = viewer.clientHeight;
+    sc = Math.min(Math.max(sc, 1), 8);
+    tx = Math.min(0, Math.max(W - W * sc, tx)); ty = Math.min(0, Math.max(H - H * sc, ty));
+    img.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + sc + ')';
+    const pxPerMm = W * sc / FIELD_MM; let L = 0.05;
+    for (const c of [2, 1, 0.5, 0.2, 0.1, 0.05]) { if (c * pxPerMm <= W * 0.28) { L = c; break; } }
+    sbarLine.style.width = (L * pxPerMm) + 'px'; sbarTxt.textContent = L >= 1 ? L + ' mm' : Math.round(L * 1000) + ' µm';
+  }
+  function zoomAt(f, cx, cy) { const ns = Math.min(Math.max(sc * f, 1), 8); tx = cx - (cx - tx) * ns / sc; ty = cy - (cy - ty) * ns / sc; sc = ns; apply(); show(slider.value); }
+  viewer.addEventListener('wheel', e => { e.preventDefault(); const r = viewer.getBoundingClientRect(); zoomAt(e.deltaY < 0 ? 1.15 : 1 / 1.15, e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+  const pts = new Map(); let pinch0 = null;
+  viewer.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; viewer.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); viewer.classList.add('drag'); });
+  viewer.addEventListener('pointermove', e => {
+    if (!pts.has(e.pointerId)) return;
+    const p = pts.get(e.pointerId), r = viewer.getBoundingClientRect();
+    if (pts.size === 1) { tx += e.clientX - p.x; ty += e.clientY - p.y; pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); apply(); return; }
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const [a, b] = [...pts.values()], d = Math.hypot(a.x - b.x, a.y - b.y);
+    if (pinch0) zoomAt(d / pinch0, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top);
+    pinch0 = d;
+  });
+  const up = e => { pts.delete(e.pointerId); pinch0 = null; if (!pts.size) viewer.classList.remove('drag'); };
+  viewer.addEventListener('pointerup', up); viewer.addEventListener('pointercancel', up);
+  const ctr = () => [viewer.clientWidth / 2, viewer.clientHeight / 2];
+  document.getElementById('zin').onclick = () => zoomAt(1.5, ...ctr());
+  document.getElementById('zout').onclick = () => zoomAt(1 / 1.5, ...ctr());
+  document.getElementById('zreset').onclick = () => { sc = 1; tx = ty = 0; apply(); show(slider.value); };
+  window.addEventListener('resize', apply); apply(); show(slider.value);
+
+  // ── 3D larva ──
+  const INFERNO = [[0, '#000004'], [0.125, '#1b0c41'], [0.25, '#4a0c6b'], [0.375, '#781c6d'], [0.5, '#a52c60'], [0.625, '#cf4446'], [0.75, '#ed6925'], [0.875, '#fb9b06'], [1, '#fcffa4']];
   window.addEventListener('load', () => {
     fetch('larva3d.json').then(r => r.json()).then(d => {
       const el = document.getElementById('plot3d'); el.innerHTML = '';
       const fmt = 'x %{x:.2f} mm<br>y %{y:.2f} mm<br>z %{z:.2f} mm<extra></extra>';
-      const body = { type: 'scatter3d', mode: 'markers', x: d.body.x, y: d.body.y, z: d.body.z, name: 'Body',
-        marker: { size: 2.4, color: d.body.c, colorscale: INFERNO, cmin: -0.15, cmax: 1, opacity: 1 }, hovertemplate: fmt };
-      const skel = { type: 'scatter3d', mode: 'lines+markers', x: d.skel.x, y: d.skel.y, z: d.skel.z, name: 'Centre line',
-        line: { color: '#ffffff', width: 4 },
-        marker: { size: 6, color: d.skel.z, colorscale: TURBO, cmin: 58.5, cmax: 62.5, line: { color: '#fff', width: 1 } }, hovertemplate: fmt };
-      const mk = (p, sym, name, col) => ({ type: 'scatter3d', mode: 'markers+text', x: [p[0]], y: [p[1]], z: [p[2]], name, text: [name],
-        textposition: 'top center', textfont: { color: '#fff', size: 14 },
-        marker: { size: 9, symbol: sym, color: col, line: { color: '#0B2545', width: 1 } }, hovertemplate: name + '<br>' + fmt });
-      const traces = [body, skel, mk(d.head, 'diamond', 'Head', '#ffffff'), mk(d.tail, 'square', 'Tail', '#ffffff'), mk(d.centroid, 'cross', 'Centroid', '#F4A259')];
+      const body = { type: 'mesh3d', x: d.mesh.x, y: d.mesh.y, z: d.mesh.z, i: d.mesh.i, j: d.mesh.j, k: d.mesh.k,
+        intensity: d.mesh.c, colorscale: INFERNO, cmin: 0, cmax: 1, showscale: false, name: 'Body',
+        lighting: { ambient: 0.55, diffuse: 0.8, specular: 0.25, roughness: 0.6, fresnel: 0.2 }, lightposition: { x: 100, y: 200, z: 400 }, hovertemplate: fmt };
+      const outline = { type: 'scatter3d', mode: 'lines', x: d.outline.x, y: d.outline.y, z: d.outline.z, name: 'Outline', line: { color: '#ffffff', width: 5 }, hoverinfo: 'skip' };
+      const mid = { type: 'scatter3d', mode: 'lines+markers', x: d.mid.x, y: d.mid.y, z: d.mid.z, name: 'Centre line',
+        line: { color: '#9fe7ef', width: 3 }, marker: { size: 3.5, color: '#9fe7ef', line: { color: '#0B2545', width: 1 } }, hovertemplate: fmt };
+      const mk = (p, sym, name) => ({ type: 'scatter3d', mode: 'markers+text', x: [p[0]], y: [p[1]], z: [p[2] - 0.3], name, text: [name],
+        textposition: 'top center', textfont: { color: '#fff', size: 15 }, marker: { size: 7, symbol: sym, color: '#ffffff', line: { color: '#0B2545', width: 1 } }, hovertemplate: name + '<extra></extra>' });
+      const traces = [body, outline, mid, mk(d.head, 'diamond', 'Head'), mk(d.tail, 'square', 'Tail')];
       const ax = (t) => ({ title: { text: t, font: { color: '#C9D6E3' } }, color: '#9aa5b1', gridcolor: '#2b3440', zerolinecolor: '#2b3440', backgroundcolor: '#0d1117', showbackground: true });
-      const cam0 = { eye: { x: 0.35, y: -1.05, z: 1.75 }, up: { x: 0, y: 0, z: 1 } };
+      const cam0 = { eye: { x: 1.1, y: -1.6, z: -1.3 }, up: { x: 0, y: 0, z: -1 } };
       const layout = { paper_bgcolor: '#0d1117', margin: { l: 0, r: 0, t: 0, b: 0 }, showlegend: false,
-        scene: { xaxis: ax('x (mm)'), yaxis: Object.assign(ax('y (mm)'), { autorange: 'reversed' }), zaxis: ax('z (mm)'), aspectmode: 'manual', aspectratio: { x: 1, y: 1, z: 0.7 }, camera: cam0 } };
+        scene: { xaxis: ax('x (mm)'), yaxis: ax('y (mm)'), zaxis: Object.assign(ax('z (mm)'), { range: [d.z0 - 0.8, d.z0 + 0.8] }), aspectmode: 'data', camera: cam0 } };
       Plotly.newPlot(el, traces, layout, { responsive: true, displaylogo: false, modeBarButtonsToRemove: ['toImage'] });
-      let ang = 0, spin = null;
-      document.getElementById('spin').onclick = () => {
-        if (spin) { cancelAnimationFrame(spin); spin = null; return; }
-        const step = () => { ang += 0.01; const r = 1.9;
-          Plotly.relayout(el, { 'scene.camera.eye': { x: r * Math.cos(ang), y: r * Math.sin(ang), z: 1.0 } });
+      let ang = 0.6, spin = null; const btn = document.getElementById('spin');
+      const stop = () => { if (spin) { cancelAnimationFrame(spin); spin = null; btn.textContent = '▶ Auto-rotate'; } };
+      btn.onclick = () => {
+        if (spin) { stop(); return; }
+        btn.textContent = '❚❚ Stop rotation';
+        const step = () => { ang += 0.008; const r = 2.0;
+          Plotly.relayout(el, { 'scene.camera': { eye: { x: r * Math.cos(ang), y: r * Math.sin(ang), z: -1.0 }, up: { x: 0, y: 0, z: -1 } } });
           spin = requestAnimationFrame(step); };
         step();
       };
-      document.getElementById('reset').onclick = () => { if (spin) { cancelAnimationFrame(spin); spin = null; } Plotly.relayout(el, { 'scene.camera': cam0 }); };
+      document.getElementById('top').onclick = () => { stop(); Plotly.relayout(el, { 'scene.camera': { eye: { x: 0, y: 0, z: -2.2 }, up: { x: 0, y: -1, z: 0 } } }); };
+      document.getElementById('side').onclick = () => { stop(); Plotly.relayout(el, { 'scene.camera': { eye: { x: 0, y: 2.4, z: 0.02 }, up: { x: 0, y: 0, z: -1 } } }); };
+      document.getElementById('reset').onclick = () => { stop(); Plotly.relayout(el, { 'scene.camera': cam0 }); };
     }).catch(() => { document.getElementById('plot3d').innerHTML = '<div class="loading">3D view could not load.</div>'; });
   });
 })();

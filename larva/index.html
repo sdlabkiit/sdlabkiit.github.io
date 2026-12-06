@@ -11,8 +11,11 @@
   * { box-sizing: border-box; }
   body { margin:0; font-family: Calibri, "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
   header { position:relative; background:var(--navy); color:#fff; padding:28px 20px 24px; text-align:center; }
-  header h1 { margin:0 auto 8px; max-width:900px; font-size:clamp(22px,3.6vw,34px); line-height:1.25; }
+  header h1 { margin:0 auto 10px; max-width:860px; font-size:clamp(18px,2.4vw,25px); line-height:1.3; }
   header p { margin:4px 0; color:#C9D6E3; font-size:16px; }
+  header .authors { color:#fff; font-size:18px; font-weight:600; margin-bottom:6px; }
+  header .aff { font-size:13.5px; line-height:1.45; margin:2px auto; max-width:900px; }
+  header sup { font-size:0.7em; }
   header .tag { display:inline-block; margin-top:10px; background:var(--teal); color:#fff; padding:4px 14px; border-radius:999px; font-weight:600; font-size:14px; }
   .labbtn { position:absolute; top:14px; right:16px; color:#fff; border:1.5px solid rgba(255,255,255,.55); border-radius:999px; padding:6px 14px; font-size:14px; font-weight:600; text-decoration:none; background:rgba(255,255,255,.06); }
   .labbtn:hover { background:#fff; color:var(--navy); }
@@ -69,8 +72,12 @@
 <header>
   <a class="labbtn" href="https://sdlabkiit.github.io/">← SD Lab website</a>
   <h1>Label-Free Structural and Biological Characterization of Mosquito Larvae via Digital Holography</h1>
-  <p>Anushree Dash, Aditya R. Nayak and Sumit Dass</p>
-  <p>KIIT Deemed to be University, Bhubaneswar &nbsp;·&nbsp; Harbor Branch Oceanographic Institute, Florida Atlantic University</p>
+  <p class="authors">Anushree Dash<sup>1</sup>, Aditya R. Nayak<sup>2,3</sup> and Sumit Dass<sup>4*</sup></p>
+  <p class="aff"><sup>1</sup>School of Biotechnology, Kalinga Institute of Industrial Technology (KIIT) Deemed to be University, Bhubaneswar, Odisha, India</p>
+  <p class="aff"><sup>2</sup>Department of Ocean and Mechanical Engineering, Florida Atlantic University, Boca Raton, FL, USA</p>
+  <p class="aff"><sup>3</sup>Harbor Branch Oceanographic Institute, Florida Atlantic University, Fort Pierce, FL, USA</p>
+  <p class="aff"><sup>4</sup>School of Electronics Engineering, Kalinga Institute of Industrial Technology (KIIT) Deemed to be University, Bhubaneswar, Odisha, India</p>
+  <p class="aff">*sumitdass87@gmail.com, sumit.dassfet@kiit.ac.in</p>
   <span class="tag">Photonics 2026, IIT Hyderabad · Poster 422</span>
 </header>
 
@@ -154,12 +161,11 @@
   <section>
     <h2>3 · Key results</h2>
     <div class="stats">
-      <div class="stat"><b>(1.47, 2.35, 60.02)</b><span>3D centroid x, y, z (mm)</span></div>
-      <div class="stat"><b>2.17 mm</b><span>body length</span></div>
-      <div class="stat"><b>0.47 mm</b><span>maximum body width</span></div>
-      <div class="stat"><b>0.15 µg</b><span>optical dry-mass index (lower bound)</span></div>
+      <div class="stat"><b>(1.47, 3.28, 61.06)</b><span>3D centroid x, y, z (mm)</span></div>
+      <div class="stat"><b>2.35 mm</b><span>body length</span></div>
+      <div class="stat"><b>450.1 ng</b><span>estimated dry mass</span></div>
+      <div class="stat"><b>L3</b><span>probable life stage</span></div>
     </div>
-    <p class="note">Values from our updated analysis (Dec 2026). The poster shows the initial analysis of the same larva. Depth z is the air-equivalent distance from the camera sensor.</p>
   </section>
 
   <section>

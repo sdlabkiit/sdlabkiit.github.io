@@ -2,6 +2,34 @@
   "_instruction": "News and updates for SD Lab. Each item has a short highlight that is shown initially and details revealed when clicked.",
   "items": [
     {
+      "id": "news-icesjms-plankton-2026-12",
+      "date": "2026-12-18",
+      "category": "Publication",
+      "highlight": "Our paper on one model for plankton images from any imaging instrument is out in the ICES Journal of Marine Science.",
+      "details": "\"A unified model for instrument-agnostic plankton image classification\" by Jon Womack, Sumit Dass, Madison E. Bennett and Aditya R. Nayak (Harbor Branch Oceanographic Institute, Florida Atlantic University) brings together 14 labelled plankton image datasets from 9 imaging systems into one dataset of 475 classes, Linnaeus475. A single transformer model trained on it reaches 87.9% balanced accuracy across instruments. The article is open access, the datasets are on Zenodo and the code is on GitHub.",
+      "links": [
+        {
+          "text": "Read the paper",
+          "url": "https://doi.org/10.1093/icesjms/fsag248",
+          "icon": "ti-external-link"
+        }
+      ]
+    },
+    {
+      "id": "news-aespc-best-paper-2026-12",
+      "date": "2026-12-12",
+      "category": "Achievement",
+      "highlight": "Saurav Jena wins the Best Paper Award (Track 4) at IEEE AESPC 2026.",
+      "details": "Saurav Jena presented our paper \"A Low-Cost, Single-Camera Approach to 3D Imaging Using Smartphone Camera and a 3D-Printed Stand\" at the IEEE 6th International Conference on Applied Electromagnetics, Signal Processing and Communication (AESPC 2026), held at KIIT on 11 to 12 December 2026, and received the Best Paper Award in Track 4: Signal, Multimedia Processing and Applications. Debarchana Sen and Dipashrita Das are co-authors of the paper. A 3D-printed stand slides a single smartphone between two fixed viewpoints, turning one camera into a stereo pair for depth measurement.",
+      "links": [
+        {
+          "text": "Award page",
+          "url": "aespc2026/",
+          "icon": "ti-trophy"
+        }
+      ]
+    },
+    {
       "id": "news-papers-accepted-2026-11",
       "date": "2026-11-09",
       "category": "Publication",

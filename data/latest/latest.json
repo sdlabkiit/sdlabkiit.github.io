@@ -2,6 +2,16 @@
   "_instruction": "Items shown in the rotating 'Latest' strip at the top of the page, newest first. Keep each text to one short sentence. 'link' can be a section (#news, #publications) or a full URL.",
   "items": [
     {
+      "tag": "Published",
+      "text": "Unified plankton image classifier across 9 imaging instruments, out in the ICES Journal of Marine Science",
+      "link": "https://doi.org/10.1093/icesjms/fsag248"
+    },
+    {
+      "tag": "Award",
+      "text": "Saurav Jena wins the Best Paper Award (Track 4) at IEEE AESPC 2026",
+      "link": "aespc2026/"
+    },
+    {
       "tag": "Award",
       "text": "GEONETRA wins Best Idea (Special Mention); GEONETRA and HoloBuoy both in the national Top 30, DoT 5G Innovation Hackathon 2026",
       "link": "#news"
@@ -9,11 +19,6 @@
     {
       "tag": "Accepted",
       "text": "Paper accepted at Photonics 2026, IIT Hyderabad: label-free holographic characterization of mosquito larvae",
-      "link": "#publications"
-    },
-    {
-      "tag": "Accepted",
-      "text": "Paper accepted at IEEE AESPC 2026: low-cost single-camera 3D imaging with a smartphone",
       "link": "#publications"
     },
     {

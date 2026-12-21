@@ -19,7 +19,8 @@
         }
       ],
       "bibtex": "@article{womack2026unified,\n  author  = {Womack, Jon and Dass, Sumit and Bennett, Madison E. and Nayak, Aditya R.},\n  title   = {A unified model for instrument-agnostic plankton image classification},\n  journal = {ICES Journal of Marine Science},\n  volume  = {83},\n  number  = {12},\n  pages   = {fsag248},\n  year    = {2026},\n  doi     = {10.1093/icesjms/fsag248}\n}",
-      "impact": "One transformer model classifies plankton images from 9 different imaging instruments (475 classes, 87.9% balanced accuracy); open data and code."
+      "impact": "One transformer model classifies plankton images from 9 different imaging instruments (475 classes, 87.9% balanced accuracy); open data and code.",
+      "selected": true
     },
     {
       "id": "pub1",
@@ -125,6 +126,26 @@
       "bibtex": "@article{dass2019microphone,\n  author  = {Dass, Sumit and Kachhap, S. and Jha, R.},\n  title   = {S-shaped Microfiber Based Diaphragm Supported Optical Microphone},\n  journal = {Journal of Physics: Photonics},\n  volume  = {1},\n  pages   = {025005},\n  year    = {2019}\n}"
     },
     {
+      "id": "pub7",
+      "type": "journal",
+      "title": "Square Knot Resonator-Based Compact Bending Sensor",
+      "color": "#BA7517",
+      "badgeType": "Journal",
+      "badgeStatus": "Published",
+      "authors": "<strong>S. Dass</strong> and R. Jha",
+      "venue": "IEEE Photonics Technology Letters",
+      "year": "2018",
+      "impact": "Compact optical fiber bending sensor based on a square knot resonator.",
+      "links": [
+        {
+          "text": "DOI",
+          "url": "https://doi.org/10.1109/LPT.2018.2857200",
+          "icon": "ti-external-link"
+        }
+      ],
+      "bibtex": "@article{dass2018squareknot,\n  author  = {Dass, Sumit and Jha, R.},\n  title   = {Square Knot Resonator-Based Compact Bending Sensor},\n  journal = {IEEE Photonics Technology Letters},\n  volume  = {30},\n  number  = {18},\n  pages   = {1649--1652},\n  year    = {2018}\n}"
+    },
+    {
       "id": "pub6",
       "type": "journal",
       "title": "Micro-tip Cantilever as Low-Frequency Microphone",
@@ -144,26 +165,6 @@
       ],
       "bibtex": "@article{dass2018cantilever,\n  author  = {Dass, Sumit and Jha, R.},\n  title   = {Micro-tip Cantilever as Low-Frequency Microphone},\n  journal = {Scientific Reports},\n  volume  = {8},\n  pages   = {12701},\n  year    = {2018}\n}",
       "selected": true
-    },
-    {
-      "id": "pub7",
-      "type": "journal",
-      "title": "Square Knot Resonator-Based Compact Bending Sensor",
-      "color": "#BA7517",
-      "badgeType": "Journal",
-      "badgeStatus": "Published",
-      "authors": "<strong>S. Dass</strong> and R. Jha",
-      "venue": "IEEE Photonics Technology Letters",
-      "year": "2018",
-      "impact": "Compact optical fiber bending sensor based on a square knot resonator.",
-      "links": [
-        {
-          "text": "DOI",
-          "url": "https://doi.org/10.1109/LPT.2018.2857200",
-          "icon": "ti-external-link"
-        }
-      ],
-      "bibtex": "@article{dass2018squareknot,\n  author  = {Dass, Sumit and Jha, R.},\n  title   = {Square Knot Resonator-Based Compact Bending Sensor},\n  journal = {IEEE Photonics Technology Letters},\n  volume  = {30},\n  number  = {18},\n  pages   = {1649--1652},\n  year    = {2018}\n}"
     },
     {
       "id": "pub8",
@@ -206,44 +207,24 @@
       "bibtex": "@article{dash2017birefringent,\n  author  = {Dash, J. N. and Dass, Sumit and Jha, R.},\n  title   = {Microfiber assisted highly bi-refringent PCF-based interferometric sensors},\n  journal = {IEEE Sensors Journal},\n  volume  = {17},\n  number  = {5},\n  pages   = {1342--1346},\n  year    = {2017}\n}"
     },
     {
-      "id": "pub9",
+      "id": "pub13",
       "type": "journal",
-      "title": "Micron wire assisted Inline Mach-Zehnder Interferometric Curvature Sensor",
+      "title": "Photonic crystal fiber microcavity based bend and temperature sensor using microfiber",
       "color": "#7F77DD",
       "badgeType": "Journal",
       "badgeStatus": "Published",
-      "authors": "<strong>S. Dass</strong> and R. Jha",
-      "venue": "IEEE Photonics Technology Letters",
+      "authors": "J. N. Dash, R. Jha and <strong>S. Dass</strong>",
+      "venue": "Sensors and Actuators A",
       "year": "2016",
-      "impact": "Inline Mach-Zehnder interferometric sensor for optical curvature measurement.",
+      "impact": "Microfiber and photonic crystal fiber microcavity sensor for bend and temperature measurement.",
       "links": [
         {
           "text": "DOI",
-          "url": "https://doi.org/10.1109/LPT.2015.2478957",
+          "url": "https://doi.org/10.1016/j.sna.2016.04.016",
           "icon": "ti-external-link"
         }
       ],
-      "bibtex": "@article{dass2016curvature,\n  author  = {Dass, Sumit and Jha, R.},\n  title   = {Micron wire assisted Inline Mach-Zehnder Interferometric Curvature Sensor},\n  journal = {IEEE Photonics Technology Letters},\n  volume  = {28},\n  number  = {1},\n  pages   = {31--34},\n  year    = {2016}\n}"
-    },
-    {
-      "id": "pub10",
-      "type": "journal",
-      "title": "Intensity-modulated SMF cascaded tapers with a hollow core PCF based microcavity for curvature sensing",
-      "color": "#1D9E75",
-      "badgeType": "Journal",
-      "badgeStatus": "Published",
-      "authors": "<strong>S. Dass</strong>, J. N. Dash and R. Jha",
-      "venue": "Journal of Optics",
-      "year": "2016",
-      "impact": "Photonic crystal fiber microcavity approach for optical curvature sensing.",
-      "links": [
-        {
-          "text": "DOI",
-          "url": "https://doi.org/10.1088/2040-8978/18/3/035006",
-          "icon": "ti-external-link"
-        }
-      ],
-      "bibtex": "@article{dass2016curvaturepcf,\n  author  = {Dass, Sumit and Dash, J. N. and Jha, R.},\n  title   = {Intensity-modulated SMF cascaded tapers with a hollow core PCF based microcavity for curvature sensing},\n  journal = {Journal of Optics},\n  volume  = {18},\n  pages   = {035006},\n  year    = {2016}\n}"
+      "bibtex": "@article{dash2016bendtemperature,\n  author  = {Dash, J. N. and Jha, R. and Dass, Sumit},\n  title   = {Photonic crystal fiber microcavity based bend and temperature sensor using microfiber},\n  journal = {Sensors and Actuators A},\n  volume  = {244},\n  pages   = {24--29},\n  year    = {2016}\n}"
     },
     {
       "id": "pub11",
@@ -266,24 +247,44 @@
       "bibtex": "@article{dass2016microfiber,\n  author  = {Dass, Sumit and Jha, R.},\n  title   = {Microfiber-wrapped bi-conical-tapered SMF for curvature sensing},\n  journal = {IEEE Sensors Journal},\n  volume  = {16},\n  number  = {10},\n  pages   = {3649--3652},\n  year    = {2016}\n}"
     },
     {
-      "id": "pub13",
+      "id": "pub10",
       "type": "journal",
-      "title": "Photonic crystal fiber microcavity based bend and temperature sensor using microfiber",
-      "color": "#7F77DD",
+      "title": "Intensity-modulated SMF cascaded tapers with a hollow core PCF based microcavity for curvature sensing",
+      "color": "#1D9E75",
       "badgeType": "Journal",
       "badgeStatus": "Published",
-      "authors": "J. N. Dash, R. Jha and <strong>S. Dass</strong>",
-      "venue": "Sensors and Actuators A",
+      "authors": "<strong>S. Dass</strong>, J. N. Dash and R. Jha",
+      "venue": "Journal of Optics",
       "year": "2016",
-      "impact": "Microfiber and photonic crystal fiber microcavity sensor for bend and temperature measurement.",
+      "impact": "Photonic crystal fiber microcavity approach for optical curvature sensing.",
       "links": [
         {
           "text": "DOI",
-          "url": "https://doi.org/10.1016/j.sna.2016.04.016",
+          "url": "https://doi.org/10.1088/2040-8978/18/3/035006",
           "icon": "ti-external-link"
         }
       ],
-      "bibtex": "@article{dash2016bendtemperature,\n  author  = {Dash, J. N. and Jha, R. and Dass, Sumit},\n  title   = {Photonic crystal fiber microcavity based bend and temperature sensor using microfiber},\n  journal = {Sensors and Actuators A},\n  volume  = {244},\n  pages   = {24--29},\n  year    = {2016}\n}"
+      "bibtex": "@article{dass2016curvaturepcf,\n  author  = {Dass, Sumit and Dash, J. N. and Jha, R.},\n  title   = {Intensity-modulated SMF cascaded tapers with a hollow core PCF based microcavity for curvature sensing},\n  journal = {Journal of Optics},\n  volume  = {18},\n  pages   = {035006},\n  year    = {2016}\n}"
+    },
+    {
+      "id": "pub9",
+      "type": "journal",
+      "title": "Micron wire assisted Inline Mach-Zehnder Interferometric Curvature Sensor",
+      "color": "#7F77DD",
+      "badgeType": "Journal",
+      "badgeStatus": "Published",
+      "authors": "<strong>S. Dass</strong> and R. Jha",
+      "venue": "IEEE Photonics Technology Letters",
+      "year": "2016",
+      "impact": "Inline Mach-Zehnder interferometric sensor for optical curvature measurement.",
+      "links": [
+        {
+          "text": "DOI",
+          "url": "https://doi.org/10.1109/LPT.2015.2478957",
+          "icon": "ti-external-link"
+        }
+      ],
+      "bibtex": "@article{dass2016curvature,\n  author  = {Dass, Sumit and Jha, R.},\n  title   = {Micron wire assisted Inline Mach-Zehnder Interferometric Curvature Sensor},\n  journal = {IEEE Photonics Technology Letters},\n  volume  = {28},\n  number  = {1},\n  pages   = {31--34},\n  year    = {2016}\n}"
     },
     {
       "id": "pub14",
@@ -303,8 +304,39 @@
           "icon": "ti-external-link"
         }
       ],
-      "bibtex": "@article{dash2015nanodisplacement,\n  author  = {Dash, J. N. and Jha, R. and Villatoro, J. and Dass, Sumit},\n  title   = {Nano-displacement sensor based on photonic crystal fiber modal interferometer},\n  journal = {Optics Letters},\n  volume  = {40},\n  number  = {4},\n  pages   = {467--470},\n  year    = {2015}\n}",
-      "selected": true
+      "bibtex": "@article{dash2015nanodisplacement,\n  author  = {Dash, J. N. and Jha, R. and Villatoro, J. and Dass, Sumit},\n  title   = {Nano-displacement sensor based on photonic crystal fiber modal interferometer},\n  journal = {Optics Letters},\n  volume  = {40},\n  number  = {4},\n  pages   = {467--470},\n  year    = {2015}\n}"
+    },
+    {
+      "id": "conf3",
+      "type": "conference",
+      "title": "A Low-Cost, Single-Camera Approach to 3D Imaging Using Smartphone Camera and a 3D-Printed Stand",
+      "color": "#D4537E",
+      "badgeType": "Conference",
+      "badgeStatus": "Best Paper Award",
+      "authors": "S. Jena, D. Sen, D. Das and <strong>S. Dass</strong>",
+      "venue": "IEEE 6th International Conference on Applied Electromagnetics, Signal Processing and Communication (AESPC 2026), KIIT, Bhubaneswar · Best Paper Award, Track 4",
+      "year": "2026",
+      "links": [
+        {
+          "text": "Award page",
+          "url": "aespc2026/",
+          "icon": "ti-trophy"
+        }
+      ],
+      "bibtex": "@inproceedings{jena2026singlecam,\n  author    = {Jena, Saurav and Sen, Debarchana and Das, Dipashrita and Dass, Sumit},\n  title     = {A Low-Cost, Single-Camera Approach to 3D Imaging Using Smartphone Camera and a 3D-Printed Stand},\n  booktitle = {IEEE International Conference on Applied Electromagnetics, Signal Processing and Communication (AESPC)},\n  year      = {2026},\n  note      = {Best Paper Award, Track 4}\n}"
+    },
+    {
+      "id": "rev1",
+      "type": "conference",
+      "title": "Label-Free Structural and Biological Characterization of Mosquito Larvae via Digital Holography",
+      "color": "#D4537E",
+      "badgeType": "Conference",
+      "badgeStatus": "Accepted",
+      "authors": "A. Dash, A. R. Nayak and <strong>S. Dass</strong>",
+      "venue": "17th International Conference on Fiber Optics &amp; Photonics (Photonics 2026), IIT Hyderabad",
+      "year": "2026",
+      "links": [],
+      "bibtex": ""
     },
     {
       "id": "conf1",
@@ -345,38 +377,6 @@
       "bibtex": "@inproceedings{jena2026zeonex,\n  author    = {Jena, Saurav and Patankar, Saanvi and Dash, Prateekshya and Dass, Sumit},\n  title     = {Surface Plasmon Activated D-Shaped ZEONEX PCF as Bio-Compatible Refractive Index Sensor},\n  booktitle = {JSAP-Optica Joint Symposia 2026 Abstracts},\n  publisher = {Optica Publishing Group},\n  pages     = {8a_A22_2},\n  address   = {Sapporo, Japan},\n  year      = {2026}\n}"
     },
     {
-      "id": "conf3",
-      "type": "conference",
-      "title": "A Low-Cost, Single-Camera Approach to 3D Imaging Using Smartphone Camera and a 3D-Printed Stand",
-      "color": "#D4537E",
-      "badgeType": "Conference",
-      "badgeStatus": "Best Paper Award",
-      "authors": "S. Jena, D. Sen, D. Das and <strong>S. Dass</strong>",
-      "venue": "IEEE 6th International Conference on Applied Electromagnetics, Signal Processing and Communication (AESPC 2026), KIIT, Bhubaneswar · Best Paper Award, Track 4",
-      "year": "2026",
-      "links": [
-        {
-          "text": "Award page",
-          "url": "aespc2026/",
-          "icon": "ti-trophy"
-        }
-      ],
-      "bibtex": "@inproceedings{jena2026singlecam,\n  author    = {Jena, Saurav and Sen, Debarchana and Das, Dipashrita and Dass, Sumit},\n  title     = {A Low-Cost, Single-Camera Approach to 3D Imaging Using Smartphone Camera and a 3D-Printed Stand},\n  booktitle = {IEEE International Conference on Applied Electromagnetics, Signal Processing and Communication (AESPC)},\n  year      = {2026},\n  note      = {Best Paper Award, Track 4}\n}"
-    },
-    {
-      "id": "rev1",
-      "type": "conference",
-      "title": "Label-Free Structural and Biological Characterization of Mosquito Larvae via Digital Holography",
-      "color": "#D4537E",
-      "badgeType": "Conference",
-      "badgeStatus": "Accepted",
-      "authors": "A. Dash, A. R. Nayak and <strong>S. Dass</strong>",
-      "venue": "17th International Conference on Fiber Optics &amp; Photonics (Photonics 2026), IIT Hyderabad",
-      "year": "2026",
-      "links": [],
-      "bibtex": ""
-    },
-    {
       "id": "conf-2018-jsap",
       "type": "conference",
       "title": "Microfiber Attached Polymer Diaphragm as a Versatile Microphone",
@@ -386,6 +386,19 @@
       "authors": "<strong>S. Dass</strong> and R. Jha",
       "venue": "79th JSAP Autumn Meeting, Nagoya Congress Center, Nagoya, Japan · Paper 21a-211B-9",
       "year": "2018",
+      "links": [],
+      "bibtex": ""
+    },
+    {
+      "id": "conf-2017-wrap",
+      "type": "conference",
+      "title": "Fabrication and Theoretical Analysis of Square Knot Resonator for Sensing Applications",
+      "color": "#D4537E",
+      "badgeType": "Conference",
+      "badgeStatus": "Published",
+      "authors": "<strong>S. Dass</strong> and R. Jha",
+      "venue": "IEEE Workshop on Recent Advances in Photonics (WRAP) 2017",
+      "year": "2017",
       "links": [],
       "bibtex": ""
     },
@@ -411,19 +424,6 @@
       "badgeStatus": "Published",
       "authors": "<strong>S. Dass</strong> and R. Jha",
       "venue": "Conference on Lasers and Electro-Optics (CLEO) 2017, IEEE",
-      "year": "2017",
-      "links": [],
-      "bibtex": ""
-    },
-    {
-      "id": "conf-2017-wrap",
-      "type": "conference",
-      "title": "Fabrication and Theoretical Analysis of Square Knot Resonator for Sensing Applications",
-      "color": "#D4537E",
-      "badgeType": "Conference",
-      "badgeStatus": "Published",
-      "authors": "<strong>S. Dass</strong> and R. Jha",
-      "venue": "IEEE Workshop on Recent Advances in Photonics (WRAP) 2017",
       "year": "2017",
       "links": [],
       "bibtex": ""

@@ -622,8 +622,10 @@ async function renderPublications() {
         ${item.links && item.links.length ? `
           <div class="pub-doi">
             ${item.links.map(link => `
-              <a href="${link.url}" class="pub-doi-link" target="_blank" rel="noopener">
-                DOI: ${link.url.replace('https://doi.org/', '')}
+              <a href="${link.url}" class="pub-doi-link"${/^https?:/.test(link.url) ? ' target="_blank" rel="noopener"' : ''}>
+                ${link.url.startsWith('https://doi.org/')
+                  ? `DOI: ${link.url.replace('https://doi.org/', '')}`
+                  : `<i class="ti ${link.icon || 'ti-external-link'}" aria-hidden="true"></i> ${link.text || link.url}`}
               </a>
             `).join('')}
           </div>

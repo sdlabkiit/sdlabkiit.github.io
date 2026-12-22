@@ -30,6 +30,25 @@
       ]
     },
     {
+      "id": "news-photonics-anushree-2026-12",
+      "date": "2026-12-12",
+      "category": "Conference",
+      "highlight": "Anushree Dash presents her poster on holography of a live mosquito larva at Photonics 2026, IIT Hyderabad.",
+      "details": "Anushree Dash, a second-year Biotechnology student, presented Poster 422, 'Label-Free Structural and Biological Characterization of Mosquito Larvae via Digital Holography', at the 17th International Conference on Fiber Optics and Photonics (Photonics 2026), held at IIT Hyderabad from 9 to 13 December 2026. The work uses inline digital holography to measure the 3D position, orientation, body length and dry mass of a live larva without killing, staining or dissecting it.",
+      "links": [
+        {
+          "text": "Event page",
+          "icon": "ti-photo",
+          "url": "photonics2026/"
+        },
+        {
+          "text": "Larva in 3D",
+          "url": "larva/",
+          "icon": "ti-cube"
+        }
+      ]
+    },
+    {
       "id": "news-papers-accepted-2026-11",
       "date": "2026-11-09",
       "category": "Publication",
@@ -70,6 +89,11 @@
       "details": "Two SDlab teams from the KIIT School of Electronics Engineering, HoloBuoy (HAC-2026-1350) and GEONETRA (HAC-2026-0174), were selected among the national Top 30 in the 5G Innovation Hackathon 2026, organized by the Department of Telecommunications, Government of India. GEONETRA also received the 'Best Idea (Special Mention)' recognition. The teams received prototype development funding, presented their prototypes at the Indian Institute of Science (IISc), Bengaluru, from September 14 to 17, 2026, and showcased them at India Mobile Congress 2026. Students Narayan Aravind, Saurav Jena, Saanvi Patankar and Ustah Puspalak represented the teams.",
       "links": [
         {
+          "text": "Event page",
+          "icon": "ti-photo",
+          "url": "hackathon2026/"
+        },
+        {
           "text": "5G Hackathon",
           "url": "https://www.instagram.com/p/DbX_AEpIH7D/?hl=en&img_index=1",
           "icon": "ti-world"
@@ -84,6 +108,11 @@
       "details": "Saanvi presented her research physically at the JSAP–Optica Joint Symposia 2026, held at the Sapporo Campus of Hokkaido University, Japan, from September 8–11, 2026. She was selected as a recipient of the JSAP–Optica Travel Award. Session: 4.1 Plasmonics and Nanophotonics. Paper Title: Optimization of a D-Shaped PCF Using Multiphysics for Sensing Applications. Program No.: 8a-A22-3. Presentation Type: Oral.",
       "links": [
         {
+          "text": "Event page",
+          "icon": "ti-photo",
+          "url": "jsap2026/"
+        },
+        {
           "text": "JSAP",
           "url": "https://meeting.jsap.or.jp/english",
           "icon": "ti-world"
@@ -97,6 +126,11 @@
       "highlight": "Saurav presents his accepted research paper online at the JSAP–Optica Joint Symposia 2026.",
       "details": "Saurav's research paper was accepted for presentation at the JSAP–Optica Joint Symposia 2026. He presented the work online during the 87th JSAP Autumn Meeting 2026, held September 8–11, 2026, at Hokkaido University, Sapporo, Japan. Session: 4.1 Plasmonics and Nanophotonics. Presentation: Surface Plasmon Activated D-Shaped ZEONEX PCF as Bio-Compatible Refractive Index Sensor. Program No.: 8a-A22-2. Presentation Type: Oral.",
       "links": [
+        {
+          "text": "Event page",
+          "icon": "ti-photo",
+          "url": "jsap2026/"
+        },
         {
           "text": "JSAP",
           "url": "https://meeting.jsap.or.jp/english",

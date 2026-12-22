@@ -331,11 +331,22 @@
       "title": "Label-Free Structural and Biological Characterization of Mosquito Larvae via Digital Holography",
       "color": "#D4537E",
       "badgeType": "Conference",
-      "badgeStatus": "Accepted",
+      "badgeStatus": "Presented",
       "authors": "A. Dash, A. R. Nayak and <strong>S. Dass</strong>",
-      "venue": "17th International Conference on Fiber Optics &amp; Photonics (Photonics 2026), IIT Hyderabad",
+      "venue": "17th International Conference on Fiber Optics &amp; Photonics (Photonics 2026), IIT Hyderabad · Poster 422",
       "year": "2026",
-      "links": [],
+      "links": [
+        {
+          "text": "Event page",
+          "icon": "ti-photo",
+          "url": "photonics2026/"
+        },
+        {
+          "text": "Larva in 3D",
+          "url": "larva/",
+          "icon": "ti-cube"
+        }
+      ],
       "bibtex": ""
     },
     {
@@ -353,6 +364,11 @@
           "text": "Optica",
           "url": "https://opg.optica.org/abstract.cfm?uri=JSAPO-2026-8a_A22_3",
           "icon": "ti-external-link"
+        },
+        {
+          "text": "Event page",
+          "icon": "ti-photo",
+          "url": "jsap2026/"
         }
       ],
       "bibtex": "@inproceedings{patankar2026dpcf,\n  author    = {Patankar, Saanvi and Jena, Saurav and Dash, Prateekshya and Dass, Sumit},\n  title     = {Optimization of a D-Shaped PCF Using Multiphysics for Sensing Applications},\n  booktitle = {JSAP-Optica Joint Symposia 2026 Abstracts},\n  publisher = {Optica Publishing Group},\n  pages     = {8a_A22_3},\n  address   = {Sapporo, Japan},\n  year      = {2026}\n}"
@@ -372,6 +388,11 @@
           "text": "Optica",
           "url": "https://opg.optica.org/abstract.cfm?uri=JSAPO-2026-8a_A22_2",
           "icon": "ti-external-link"
+        },
+        {
+          "text": "Event page",
+          "icon": "ti-photo",
+          "url": "jsap2026/"
         }
       ],
       "bibtex": "@inproceedings{jena2026zeonex,\n  author    = {Jena, Saurav and Patankar, Saanvi and Dash, Prateekshya and Dass, Sumit},\n  title     = {Surface Plasmon Activated D-Shaped ZEONEX PCF as Bio-Compatible Refractive Index Sensor},\n  booktitle = {JSAP-Optica Joint Symposia 2026 Abstracts},\n  publisher = {Optica Publishing Group},\n  pages     = {8a_A22_2},\n  address   = {Sapporo, Japan},\n  year      = {2026}\n}"

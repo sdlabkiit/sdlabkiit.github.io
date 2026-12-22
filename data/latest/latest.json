@@ -14,12 +14,12 @@
     {
       "tag": "Award",
       "text": "GEONETRA wins Best Idea (Special Mention); GEONETRA and HoloBuoy both in the national Top 30, DoT 5G Innovation Hackathon 2026",
-      "link": "#news"
+      "link": "hackathon2026/"
     },
     {
-      "tag": "Accepted",
-      "text": "Paper accepted at Photonics 2026, IIT Hyderabad: label-free holographic characterization of mosquito larvae",
-      "link": "#publications"
+      "tag": "Poster",
+      "text": "Anushree Dash presents live mosquito-larva holography at Photonics 2026, IIT Hyderabad",
+      "link": "photonics2026/"
     },
     {
       "tag": "Published",
@@ -29,7 +29,7 @@
     {
       "tag": "Award",
       "text": "Saanvi Patankar receives the JSAP-Optica Joint Symposia 2026 Travel Award",
-      "link": "#news"
+      "link": "jsap2026/"
     },
     {
       "tag": "Journal",

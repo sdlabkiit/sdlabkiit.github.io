@@ -557,11 +557,24 @@ async function renderResearch() {
           <div class="modal-tags">
             ${(item.tags || []).map(tag => `<span class="ptag">${tag}</span>`).join('')}
           </div>
+          ${highlightsHtml(item.highlights, 'Recent highlights', true)}
           ${relatedHtml}
         </div>
       </div>
     `;
   });
+}
+
+// Links to event pages, shown in team and research pop-ups
+function highlightsHtml(list, heading, asSubhead) {
+  if (!list || !list.length) return '';
+  const items = list.map(h => {
+    const ext = /^https?:/.test(h.url) ? ' target="_blank" rel="noopener"' : '';
+    return `<li><a href="${h.url}"${ext}>${h.text} <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>`;
+  }).join('');
+  return asSubhead
+    ? `<h4 class="modal-subhead">${heading}</h4><ul class="modal-highlights">${items}</ul>`
+    : `<div class="modal-body"><strong>${heading}:</strong><ul class="modal-highlights">${items}</ul></div>`;
 }
 
 function applyDefaultPubFilter() {
@@ -903,6 +916,8 @@ async function renderTeam() {
               <ul class="modal-list">${item.awards.map(a => `<li>${a}</li>`).join('')}</ul>
             </div>
           ` : ''}
+
+          ${highlightsHtml(item.highlights, 'Conferences and events', false)}
 
           ${item.education ? `
             <p class="modal-body">

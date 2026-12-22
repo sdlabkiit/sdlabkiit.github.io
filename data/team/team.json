@@ -50,7 +50,13 @@
       "status": "present",
       "github": "https://github.com/debarchanasen28",
       "project": "Stereo imaging: co-author of the low-cost single-camera 3D imaging paper which won the Best Paper Award at IEEE AESPC 2026",
-      "awards": []
+      "awards": [],
+      "highlights": [
+        {
+          "text": "Co-author, Best Paper Award, IEEE AESPC 2026",
+          "url": "aespc2026/"
+        }
+      ]
     },
     {
       "id": "modal-dipashrita",
@@ -77,7 +83,13 @@
       "isOpenPosition": false,
       "status": "present",
       "project": "Stereo imaging: co-author of the low-cost single-camera 3D imaging paper which won the Best Paper Award at IEEE AESPC 2026",
-      "awards": []
+      "awards": [],
+      "highlights": [
+        {
+          "text": "Co-author, Best Paper Award, IEEE AESPC 2026",
+          "url": "aespc2026/"
+        }
+      ]
     },
     {
       "id": "modal-saurav",
@@ -110,6 +122,20 @@
         "DoT 5G Innovation Hackathon 2026: national Top 30 with teams HoloBuoy and GEONETRA; GEONETRA also won Best Idea (Special Mention)",
         "Semi-finalist, Atomquest 2025",
         "Finalist, TechTrackk 2.0 Ideathon, MANIT Bhopal"
+      ],
+      "highlights": [
+        {
+          "text": "Best Paper Award, IEEE AESPC 2026, KIIT",
+          "url": "aespc2026/"
+        },
+        {
+          "text": "Talk (online), JSAP-Optica Joint Symposia 2026, Sapporo",
+          "url": "jsap2026/"
+        },
+        {
+          "text": "HoloBuoy and GEONETRA at IISc Bengaluru and India Mobile Congress 2026",
+          "url": "hackathon2026/"
+        }
       ]
     },
     {
@@ -143,6 +169,16 @@
         "DoT 5G Innovation Hackathon 2026: national Top 30 with teams HoloBuoy and GEONETRA; GEONETRA also won Best Idea (Special Mention)",
         "Semi-finalist, Atomquest 2025",
         "Finalist, TechTrackk 2.0 Ideathon, MANIT Bhopal"
+      ],
+      "highlights": [
+        {
+          "text": "Talk in person and JSAP-Optica Travel Award, Sapporo, Japan",
+          "url": "jsap2026/"
+        },
+        {
+          "text": "HoloBuoy and GEONETRA at IISc Bengaluru and India Mobile Congress 2026",
+          "url": "hackathon2026/"
+        }
       ]
     },
     {
@@ -177,6 +213,12 @@
         "Runner-up, Hack-The-IoT, KIIT Fest 9.0",
         "Semi-finalist, Atomquest 2025",
         "Finalist, TechTrackk, MNIT Bhopal"
+      ],
+      "highlights": [
+        {
+          "text": "Led GEONETRA to Best Idea (Special Mention); presented at IISc Bengaluru and India Mobile Congress 2026",
+          "url": "hackathon2026/"
+        }
       ]
     },
     {
@@ -210,6 +252,12 @@
         "Finalist, TechTrackk 2.0, MNIT Bhopal 2025",
         "Semi-finalist, Atomquest 2025",
         "KIIT Merit Scholarship 2026 and IAFBA Scholarship"
+      ],
+      "highlights": [
+        {
+          "text": "GEONETRA, Best Idea (Special Mention), 5G Innovation Hackathon 2026",
+          "url": "hackathon2026/"
+        }
       ]
     },
     {
@@ -290,8 +338,18 @@
       "currentPosition": "2nd Year Biotechnology student",
       "isOpenPosition": false,
       "status": "present",
-      "project": "Label-free structural and biological characterization of mosquito larvae via digital holography (first author, accepted at Photonics 2026, IIT Hyderabad)",
-      "awards": []
+      "project": "Label-free structural and biological characterization of mosquito larvae via digital holography (first author, presented at Photonics 2026, IIT Hyderabad)",
+      "awards": [],
+      "highlights": [
+        {
+          "text": "Poster, Photonics 2026, IIT Hyderabad",
+          "url": "photonics2026/"
+        },
+        {
+          "text": "Explore the larva in 3D",
+          "url": "larva/"
+        }
+      ]
     },
     {
       "id": "modal-anirban",
@@ -360,7 +418,13 @@
       "status": "past",
       "github": "https://github.com/prateekshyadash",
       "project": "Zeonex-based D-shaped photonic crystal fiber refractive index sensor (COMSOL); co-author of the lab's Zeonex PCF sensor papers",
-      "awards": []
+      "awards": [],
+      "highlights": [
+        {
+          "text": "Co-author of two talks, JSAP-Optica Joint Symposia 2026, Sapporo",
+          "url": "jsap2026/"
+        }
+      ]
     }
   ]
 }

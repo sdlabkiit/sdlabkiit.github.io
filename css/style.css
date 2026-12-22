@@ -1268,3 +1268,11 @@ body { overflow-x: hidden; }
 .pcard:not(.pcard-placeholder), .cblock { background: var(--color-surface); border: none; border-radius: 18px; box-shadow: var(--card-shadow); }
 .pcard:not(.pcard-placeholder):hover { background: var(--color-surface); transform: translateY(-3px); box-shadow: var(--card-shadow-hover); }
 .pcard-placeholder { border: 1.5px dashed var(--color-border-mid); border-radius: 18px; }
+
+/* Event-page links in team and research pop-ups */
+.modal-highlights { list-style:none; margin:8px 0 0; padding:0; display:flex; flex-direction:column; gap:6px; }
+.modal-highlights a { display:inline-flex; align-items:center; gap:6px; text-decoration:none; color:var(--accent-indigo);
+  background:rgba(127,119,221,0.10); border-radius:10px; padding:7px 12px; font-size:14px; line-height:1.4; }
+.modal-highlights a:hover { background:rgba(127,119,221,0.20); }
+.modal-highlights .ti { font-size:14px; flex:none; }
+[data-theme="dark"] .modal-highlights a { background: rgba(127,119,221,0.18); color: #B5B0F0; }

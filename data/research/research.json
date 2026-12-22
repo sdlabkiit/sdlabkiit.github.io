@@ -18,6 +18,20 @@
     ],
     "publications": [
       "rev1"
+    ],
+    "highlights": [
+      {
+        "text": "Anushree Dash presents live mosquito-larva holography at Photonics 2026",
+        "url": "photonics2026/"
+      },
+      {
+        "text": "Explore the larva in 3D",
+        "url": "larva/"
+      },
+      {
+        "text": "HoloBuoy, a holographic water quality buoy, in the national Top 30 of the 5G Innovation Hackathon",
+        "url": "hackathon2026/"
+      }
     ]
   },
   {
@@ -40,6 +54,12 @@
     "publications": [
       "pub1",
       "conf3"
+    ],
+    "highlights": [
+      {
+        "text": "Best Paper Award, IEEE AESPC 2026, for low-cost single-camera 3D imaging",
+        "url": "aespc2026/"
+      }
     ]
   },
   {
@@ -72,6 +92,12 @@
       "conf-2016-photonics",
       "conf-2017-fio",
       "conf-2015-fio"
+    ],
+    "highlights": [
+      {
+        "text": "Two talks and a Travel Award at the JSAP-Optica Joint Symposia 2026, Sapporo",
+        "url": "jsap2026/"
+      }
     ]
   },
   {
